@@ -1,0 +1,2 @@
+@openzeppelin/contracts/=node_modules/@openzeppelin/contracts/
+@chainlink/contracts/src/v0.8/vendor/openzeppelin-solidity/v4.8.3/contracts/=node_modules/@openzeppelin/contracts-4.8.3/
